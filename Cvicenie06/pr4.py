@@ -5,7 +5,7 @@
 
 PIN = "8888"
 pokusy = 3
-zostatok =888 100.0
+zostatok =100.0
 
 # overenie pinu
 

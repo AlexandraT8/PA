@@ -3,3 +3,12 @@ class Auto:
         self.znacka = znacka
         self.farba = farba
 
+    def jazdi(self):  # metoda objektu
+        print(f"{self.znacka} v {self.farba} farbe prave jazdi")
+
+auto1 = Auto("Škoda", "Fialova") # vytvorenie objektu
+auto2 = Auto("ČOPER", "Ružova") # vytvorenie objektu
+
+auto1.jazdi()   # volanie metody objektu
+auto2.jazdi()   # volanie metody objektu
+
